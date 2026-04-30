@@ -1,0 +1,3 @@
+pyuic5 FirstUi.ui -o FirstUi.py
+
+python -m PyQt6.uic.pyuic -o FirstUi.py -x FirstUi.ui
